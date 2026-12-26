@@ -65,5 +65,5 @@ h1{font-size:clamp(56px,18.5vw,92px)}
 .three{grid-template-columns:1fr;gap:52px}.three .dr{max-width:300px}
 .scene{flex-direction:column;align-items:stretch}.flow{width:100%;margin:28px 0 20px}.flow .dr{stroke-width:1.7}.flow ol{font-size:11px}.flow li{padding:0 3px}.rows .dr{stroke-width:1.3}.hl{stroke-width:1.8}.scene img{width:96%;margin:0 -8% 0 auto}
 .nums{grid-template-columns:1fr}.nums div{border-right:0;border-bottom:1px dashed var(--rule);padding-block:22px}
-.spec div{grid-template-columns:1fr;gap:4px}.spec.one div{grid-template-columns:84px minmax(0,1fr)}.spec.one div{gap:10px}.spec.one dd{font-size:13px;white-space:nowrap}.time li{grid-template-columns:1fr;gap:2px;padding-left:22px}}
+.spec div{grid-template-columns:1fr;gap:4px}.spec.one div{grid-template-columns:70px minmax(0,1fr)}.spec.one dt{font-size:14px}.spec.one div{gap:10px}.spec.one dd{font-size:13px;white-space:nowrap}.time li{grid-template-columns:1fr;gap:2px;padding-left:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
