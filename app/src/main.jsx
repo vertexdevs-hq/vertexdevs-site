@@ -1,2 +1,2 @@
-import {hydrateRoot} from 'react-dom/client';import App from './App.jsx';import './app.css';
-hydrateRoot(document.getElementById('app'),<App/>);
+import {hydrateRoot} from 'react-dom/client';import P from './paginas.jsx';import './app.css';import './paginas.css';
+const e=document.getElementById('app'),C=P[e.dataset.p];hydrateRoot(e,<C/>);

@@ -102,4 +102,4 @@ h1{font-size:clamp(56px,18.5vw,92px)}
 @media(max-width:900px){#sobre{display:block}.foto{margin:0 calc(var(--in)*-1);min-height:0;height:min(110vw,620px)}#sobre .time{display:block;padding-top:40px;padding-bottom:40px}#sobre .time li{display:grid;padding:0 0 26px 22px;border-left:1px solid var(--rule)}#sobre .time li::before{left:-7px;top:12px;width:13px;height:1px}#sobre .time li:last-child::before{left:-4.5px;top:8px}}
 @media(max-width:700px){.abre{display:block;margin-top:0}.abre h2{padding:0}.abre img{width:92%;margin:18px 0 0 auto}}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none}.brand span{font-weight:600;letter-spacing:-.02em}
-@media(max-width:700px){nav a[href$="#projetos"],nav a[href$="#mentoria"]{display:none}.brand span{display:none}}
+@media(max-width:700px){nav a[href$="#sistemas"],nav a[href$="#mentoria"],nav a[href$="#contato"]{display:none}.brand span{display:none}}

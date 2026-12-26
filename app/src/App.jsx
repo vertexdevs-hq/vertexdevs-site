@@ -7,9 +7,7 @@ import Minis from './Minis.jsx';
 import {useRolagem} from './uso.js';
 import {T} from '../../ferramentas/figuras.mjs';
 import {TEXTOS} from '../../ferramentas/textos.mjs';
-import sig from '../../assets/assinatura.svg?raw';
-const Sig=()=><span className="sig" dangerouslySetInnerHTML={{__html:sig.replace(/<\?xml.*?\?>/,'').replace('fill="#08090a"','fill="currentColor"')}}/>;
-const mov=v=>{try{localStorage.setItem('mov',v)}catch{}location.reload()};
+import {Topo,Pe} from './Comum.jsx';
 const VIDA=[['2013','Engenharia, UNIPAMPA','Base em modelagem, medição e controle de processos.'],['2018','Engenheiro consultor','Responsável técnico, com registro no CREA, na indústria metalmecânica.'],['2019','Fundador de SaaS','Produto, tecnologia e operação comercial de um SaaS de energia.'],['2021','Consultor de processos','Projetos estaduais e nacionais para indústrias, Sistema S e FIESC.'],['2026','Mentor, Viver de IA','Sistemas de gestão e de processos com IA.']];
 const FOTOS=[['via-falando',1000,1260,'Guilherme Barboza conversando no escritório'],['via-explicando',1400,1172,'Guilherme Barboza sentado, explicando com as mãos'],['via-quadro',1300,1046,'Guilherme Barboza concentrado diante de um quadro branco'],['via-em-pe',1100,1128,'Guilherme Barboza de pé, explicando'],['via-ouvindo',1000,1110,'Guilherme Barboza ouvindo durante uma reunião']];
 function Hero(){const h=useRef(null),[g,set]=useState(false);useEffect(()=>set(true),[]);
@@ -32,8 +30,9 @@ function Numeros(){return <section className="numeros" aria-label="Números"><p 
 function Casa(){const s=useRef(null);useRolagem(s,(_,b)=>s.current.style.setProperty('--v',Math.max(0,Math.min(1,(innerHeight*.85-b.top)/(innerHeight*.75)))));
  return <section className="vertex" id="trajetoria" ref={s}><h2>Viver de IA</h2><div className="dupla"><p className="grande">É onde o Guilherme trabalha hoje, como mentor e desenvolvedor.</p><p>Antes vieram a engenharia, a indústria, um produto próprio de software e a consultoria de processos. É dessa mistura que sai o jeito de trabalhar: entender a operação, desenhar, construir e acompanhar o uso.</p></div>
  <ol className="linha">{VIDA.map(([a,t,x],i)=><li key={a} style={{'--k':i}}><time>{a}</time><h3>{t}</h3><p>{x}</p></li>)}</ol></section>}
-export default function App(){const t=useRef(null);useEffect(()=>{let y=scrollY;const f=()=>{const n=scrollY;if(Math.abs(n-y)>6){t.current.classList.toggle('some',n>y&&n>120);y=n}};addEventListener('scroll',f,{passive:true});return()=>removeEventListener('scroll',f)},[]);return <><header className="topo" ref={t}><a href="#inicio" className="marca" aria-label="Guilherme Barboza, Vertex, início"><Sig/><span>Vertex</span></a><nav aria-label="Seções"><a href="#sistemas">Sistemas</a><a href="#mentoria">Mentoria</a><a href="#notas">Bastidores</a><a href="#contato">Contato</a></nav></header>
+function Portas(){return <section className="portas" aria-label="Mais"><a href="palestras.html"><h2>Palestras e cursos</h2><p>Palestras, workshops, hackathons e capacitações sobre IA dentro da operação.</p></a><a href="videos.html"><h2>Vídeos</h2><p>Os temas do canal no YouTube, com os sistemas abertos por dentro.</p></a></section>}
+export default function App(){return <><Topo/>
  <main><Hero/><Areia/>
  <div className="faixa" aria-label="Integrações com que já trabalhamos"><ScrollVelocity velocity={45} numCopies={4} outlineAlternate texts={['TOTVS Protheus · SAP Business One · SAP S/4HANA · Omie · Bling · Conta Azul · Fluig · ','NF-e · CT-e · MDF-e · eSocial · SPED · Open Finance · CNAB · PIX · WhatsApp · DUIMP · ','Agentes de voz · Conciliação bancária · Aprovação por alçada · Robôs de portal · Busca em documentos · CRM · Supabase · ']}/></div>
- <Minis/><Mentoria/><Numeros/><Notas/><Casa/></main>
- <footer id="contato"><h2>Vamos conversar</h2><dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5521920509475">+55 21 92050-9475</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ghmbarboza">ghmbarboza</a></dd></div><div><dt>E-mail</dt><dd><a href="mailto:guilherme.barboza@vertexdevs.org">guilherme.barboza@vertexdevs.org</a></dd></div></dl><p className="via">Projetos e contratações são tratados pela <a href="https://viverdeia.ai">Viver de IA</a>.</p><div className="fim"><Sig/><p>Vertex Sistemas e Inteligência Artificial Ltda<br/>CNPJ 70.809.314/0001-15<br/>Florianópolis, SC<br/><button className="menos" onClick={()=>mov('0')}>Reduzir animações</button></p></div></footer><button className="mov" onClick={()=>mov('1')}>Ativar animações</button></>}
+ <Minis/><Mentoria/><Numeros/><Portas/><Notas/><Casa/></main>
+ <Pe/></>}
