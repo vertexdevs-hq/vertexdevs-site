@@ -59,7 +59,7 @@ ${topo('')}
 </section>
 
 <section id="textos" class="band inv">${cross}
- <h2>Textos</h2>
+ <div class="abre"><h2>Textos</h2><img src="assets/gb-textos.webp" width="871" height="987" loading="lazy" alt="Guilherme Barboza de camisa branca, explicando algo com a mão" /></div>
  <div class="posts">
  ${TEXTOS.map(t=>`<a class="post" href="textos/${t.slug}.html"><div><h3>${t.titulo}</h3><p>${t.resumo}</p><small>${min(t)} min de leitura</small></div>${T[t.fig]}</a>`).join('\n ')}
  </div>
@@ -82,9 +82,10 @@ ${topo('')}
 </section>
 
 <section id="sobre" class="band traj">${cross}
- <div><h2>Sobre. <span>Cheguei ao software pela operação.</span></h2>
+ <div class="quem"><h2>Sobre. <span>Cheguei ao software pela operação.</span></h2>
  <p class="intro">Quando alguém traz um pedido de sistema, procuro primeiro entender o que as pessoas fazem, por que fazem daquele jeito e o que acontece quando algo sai do previsto. Esse hábito vem da engenharia e da consultoria.</p>
  <p class="intro">Hoje sou mentor na Viver de IA, onde já fiz mais de 300 mentorias com empresários e equipes. A conversa parte do processo da empresa e, como também desenvolvo, muitas vezes termina com o sistema, o banco de dados e o código abertos na mesa.</p></div>
+ <div class="foto"><img src="assets/gb-sobre.webp" width="801" height="1322" loading="lazy" alt="Guilherme Barboza de braços cruzados, olhando para o lado" /></div>
  <ol class="time">${VIDA.map(([d,t,x])=>`<li><time>${d}</time><div><h3>${t}</h3><p>${x}</p></div></li>`).join('')}</ol>
 </section>
 
