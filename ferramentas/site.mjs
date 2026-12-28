@@ -32,7 +32,7 @@ const head=({r='',titulo,desc,url,ld,tipo='website'})=>`<!doctype html>
 const topo=r=>`<header class="top"><a class="brand" href="${r}index.html" aria-label="Guilherme Barboza, início">${sig}<span>Guilherme Barboza</span></a>
 <nav aria-label="Seções"><a href="${r}index.html#sistemas">Sistemas</a><a href="${r}index.html#mentoria">Mentoria</a><a href="${r}palestras.html">Palestras</a><a href="${r}videos.html">Vídeos</a><a href="${r}index.html#notas">Bastidores</a><a href="${r}index.html#contato">Contato</a></nav></header>`;
 const pe=`<footer>${cross}<p>Guilherme Barboza<br>Florianópolis, SC</p>${sig}</footer>`;
-const pessoa={'@type':'Person',name:'Guilherme Barboza',jobTitle:'Engenheiro, mentor e desenvolvedor',url:SITE,sameAs:['https://www.linkedin.com/in/ghmbarboza']};
+const pessoa={'@type':'Person',name:'Guilherme Barboza',jobTitle:'Engenheiro de IA',worksFor:{'@type':'Organization',name:'Viver de IA'},url:SITE,sameAs:['https://www.linkedin.com/in/ghmbarboza']};
 const ancora=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 fs.mkdirSync('textos',{recursive:true});
 TEXTOS.forEach((t,i)=>{const n=TEXTOS[(i+1)%TEXTOS.length],hs=[];
