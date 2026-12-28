@@ -3,7 +3,7 @@
 import fs from 'fs';
 import {T} from './figuras.mjs';
 import {TEXTOS} from './textos.mjs';
-const SITE='https://vertexdevs.org/',MES='Dezembro de 2026',MESISO='2026-12';
+const SITE='https://guilhermebarboza.com/',MES='Dezembro de 2026',MESISO='2026-12';
 const sig=fs.readFileSync('assets/assinatura.svg','utf8').replace(/<\?xml.*?\?>/,'').trim().replace('fill="#08090a"','fill="currentColor"');
 const cross='<i class="x l"></i><i class="x r"></i>',grid=`<div class="grid" aria-hidden="true">${'<i></i>'.repeat(12)}</div>`;
 const min=t=>Math.max(2,Math.round(t.corpo.replace(/<[^>]+>/g,' ').split(/\s+/).length/190));

@@ -6,7 +6,7 @@ await build({...base,base:'./',build:{outDir:'.dist/c',emptyOutDir:true,cssCodeS
 const ssr=(await import(pathToFileURL(A+'/.dist/s/'+fs.readdirSync(A+'/.dist/s').find(f=>/ssr/.test(f))))).default;
 fs.copyFileSync(A+'/.dist/c/app.js',R+'/assets/app.js');fs.copyFileSync(A+'/.dist/c/app.css',R+'/assets/app.css');
 const {CASOS}=await import(pathToFileURL(A+'/src/casos.js'));
-const U='https://vertexdevs.org/',v=Date.now().toString(36);
+const U='https://guilhermebarboza.com/',v=Date.now().toString(36);
 const PAG={index:['Guilherme Barboza · IA dentro da operação','Guilherme Barboza, mentor de IA. IA dentro da operação, em processos, sistemas de gestão e atendimento.',''],palestras:['Palestras e cursos · Guilherme Barboza','Palestras, workshops, hackathons e cursos curtos sobre IA dentro da operação, com Guilherme Barboza.','palestras.html'],videos:['Vídeos · Guilherme Barboza','Os temas do canal de Guilherme Barboza no YouTube: sistemas com IA abertos por dentro.','videos.html'],...Object.fromEntries(Object.entries(CASOS).map(([n,c])=>[n,[`${c.titulo} · Guilherme Barboza`,c.desc,n+'.html']]))};
 const EU={'@type':'Person',name:'Guilherme Barboza',jobTitle:'Mentor de IA, engenheiro e desenvolvedor',url:U,sameAs:['https://www.linkedin.com/in/ghmbarboza']};
 for(const [n,[TT,D,u]] of Object.entries(PAG)){const html=ssr(n),c=CASOS[n],ld=c?{'@type':'Article',headline:c.titulo,description:c.desc,inLanguage:'pt-BR',url:U+u,author:EU}:EU;
