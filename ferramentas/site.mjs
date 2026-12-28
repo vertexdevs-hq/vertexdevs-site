@@ -22,7 +22,7 @@ const head=({r='',titulo,desc,url,ld,tipo='website'})=>`<!doctype html>
   <link rel="alternate" type="application/rss+xml" title="Textos de Guilherme Barboza" href="${r}feed.xml" />
   <meta property="og:title" content="${titulo}" />
   <meta property="og:description" content="${desc}" />
-  <meta property="og:image" content="${SITE}assets/og-image.jpg" />
+  <meta property="og:image" content="${SITE}assets/og-image.jpg?v=2" />
   <meta property="og:url" content="${url}" />
   <meta property="og:type" content="${tipo}" />
   <link rel="preload" href="${r}assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />

@@ -5,7 +5,7 @@ const ESP=[
  ['Sistemas de gestão','Financeiro, compras, fiscal e estoque no mesmo lugar, com cada número ligado à sua origem.',[3,5,1]],
  ['Agentes de IA','Atendimento por voz e WhatsApp que consulta o sistema, registra o que fez e sabe a hora de chamar uma pessoa.',[2,7,-1]],
  ['Integrações','ERP, banco, prefeitura, SEFAZ e portais sem API conversando entre si.',[4,6,1]],
- ['Processos','Antes de construir, entendemos como o trabalho acontece, inclusive as exceções.',[1,4,-1]],
+ ['Processos','Antes de construir, entendemos quem faz o quê e onde o trabalho para.',[1,4,-1]],
  ['Dados','Modelagem, conciliação e conferência para que o número da tela seja o número certo.',[5,8,-1]],
  ['Mentoria em IA','Sentamos com empresários e equipes para decidir o que construir e construir junto.',null]];
 const G=220,TEMPO=6500;
@@ -45,6 +45,6 @@ export default function Areia(){const cv=useRef(null),alvo=useRef(0),bate=useRef
   const mv=v=>{const r=c.getBoundingClientRect();mx=(v.clientX-r.left)*D;my=(v.clientY-r.top)*D},sai=()=>{mx=my=-9e9},toque=()=>{bate.current=1};
   mede();if(quieto){parado.current=()=>{const ro=!ESP[alvo.current][2]&&R;bate.current=0;e=0;for(let k=0;k<240;k++)passo(1,FS[alvo.current]||FS[0],ro);Z.fill(0);tilt=ro?0:.8;anda()};parado.current()}
   const o=new IntersectionObserver(([v])=>{vis=v.isIntersecting;setVer(v.intersectionRatio>.35);vis&&anda()},{threshold:[0,.4]});o.observe(c);const re=()=>{mede();anda()};addEventListener('resize',re);c.addEventListener('pointermove',mv);c.addEventListener('pointerleave',sai);c.addEventListener('pointerdown',toque);
-  const h=document.querySelector('.hero .eu');img.src=h.currentSrc||h.src;img.decode().then(()=>{R=retrato(img,N)}).catch(()=>{});
+  img.src='assets/gb-hero.webp';img.decode().then(()=>{R=retrato(img,N)}).catch(()=>{});
   return()=>{vivo=false;o.disconnect();cancelAnimationFrame(raf);removeEventListener('resize',re)}},[]);
  return <section className="areia" id="especialidades"><canvas ref={cv} aria-hidden="true"/><div className="esp"><h2>O que fazemos</h2><ul>{ESP.map(([t,x],k)=><li key={t} className={k===i?'on':''}><button onClick={()=>vai(k)} aria-expanded={k===i}>{t}</button><div><p>{x}</p></div>{k===i&&solta&&ver&&<i style={{animationDuration:TEMPO+'ms'}}/>}</li>)}</ul></div></section>}
