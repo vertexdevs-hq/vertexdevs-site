@@ -7,7 +7,7 @@ const SITE='https://vertexdevs.org/',MES='Dezembro de 2026',MESISO='2026-12';
 const sig=fs.readFileSync('assets/assinatura.svg','utf8').replace(/<\?xml.*?\?>/,'').trim().replace('fill="#08090a"','fill="currentColor"');
 const cross='<i class="x l"></i><i class="x r"></i>',grid=`<div class="grid" aria-hidden="true">${'<i></i>'.repeat(12)}</div>`;
 const min=t=>Math.max(2,Math.round(t.corpo.replace(/<[^>]+>/g,' ').split(/\s+/).length/190));
-const DESC='Bastidores de sistemas com IA dentro da operação, por Guilherme Barboza e Vertex.';
+const DESC='Bastidores de sistemas com IA dentro da operação, por Guilherme Barboza.';
 const head=({r='',titulo,desc,url,ld,tipo='website'})=>`<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -29,9 +29,9 @@ const head=({r='',titulo,desc,url,ld,tipo='website'})=>`<!doctype html>
   <link rel="stylesheet" href="${r}styles.css" />
   <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;
-const topo=r=>`<header class="top"><a class="brand" href="${r}index.html" aria-label="Guilherme Barboza, Vertex, início">${sig}<span>Vertex</span></a>
+const topo=r=>`<header class="top"><a class="brand" href="${r}index.html" aria-label="Guilherme Barboza, início">${sig}<span>Guilherme Barboza</span></a>
 <nav aria-label="Seções"><a href="${r}index.html#sistemas">Sistemas</a><a href="${r}index.html#mentoria">Mentoria</a><a href="${r}palestras.html">Palestras</a><a href="${r}videos.html">Vídeos</a><a href="${r}index.html#notas">Bastidores</a><a href="${r}index.html#contato">Contato</a></nav></header>`;
-const pe=`<footer>${cross}<p>Vertex Sistemas e Inteligência Artificial Ltda<br>CNPJ 70.809.314/0001-15<br>Florianópolis, SC</p>${sig}</footer>`;
+const pe=`<footer>${cross}<p>Guilherme Barboza<br>Florianópolis, SC</p>${sig}</footer>`;
 const pessoa={'@type':'Person',name:'Guilherme Barboza',jobTitle:'Engenheiro, mentor e desenvolvedor',url:SITE,sameAs:['https://www.linkedin.com/in/ghmbarboza']};
 const ancora=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 fs.mkdirSync('textos',{recursive:true});
