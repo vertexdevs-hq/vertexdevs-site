@@ -8,7 +8,7 @@ import {useRolagem} from './uso.js';
 import {T} from '../../ferramentas/figuras.mjs';
 import {TEXTOS} from '../../ferramentas/textos.mjs';
 import {Topo,Pe} from './Comum.jsx';
-const VIDA=[['2013','Engenharia, UNIPAMPA','Base em modelagem, medição e controle de processos.'],['2018','Engenheiro consultor','Responsável técnico, com registro no CREA, na indústria metalmecânica.'],['2019','Fundador de SaaS','Produto, tecnologia e operação comercial de um SaaS de energia.'],['2021','Consultor de processos','Projetos estaduais e nacionais para indústrias, Sistema S e FIESC.'],['2026','Engenheiro de IA','Sistemas de gestão com IA para grandes empresas.']];
+const VIDA=[['2013','Engenharia de Energia, UNIPAMPA','Base em modelagem, medição e controle de processos.'],['2018','Engenheiro consultor','Responsável técnico, com registro no CREA, na indústria metalmecânica.'],['2019','Fundador de SaaS','Produto, tecnologia e operação comercial de um SaaS de energia.'],['2021','Consultor de processos','Projetos estaduais e nacionais para indústrias, Sistema S e FIESC.'],['2026','Engenheiro de IA','Sistemas de gestão com IA para grandes empresas.']];
 const FOTOS=[['via-falando',1000,1260,'Guilherme Barboza conversando no escritório'],['via-explicando',1400,1172,'Guilherme Barboza sentado, explicando com as mãos'],['via-quadro',1300,1046,'Guilherme Barboza concentrado diante de um quadro branco'],['via-em-pe',1100,1128,'Guilherme Barboza de pé, explicando']];
 function Hero(){const h=useRef(null),[g,set]=useState(false);useEffect(()=>set(true),[]);
  useRolagem(h,(_,b)=>h.current.style.setProperty('--s',Math.max(0,Math.min(1,-b.top/b.height))));
